@@ -883,7 +883,7 @@ select.input{cursor:pointer}
   left: -24px;
   right: -24px;
   height: 450px;
-  background-image: url(/earth-bg.png);
+  background-image: url(/earth-bg.webp);
   background-size: cover;
   background-position: center top;
   opacity: 0.7;
@@ -1140,7 +1140,7 @@ function PublicCheckIn({ event }) {
   if (submitted) {
     return (
       <div style={{ height: "100vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", background: "#f9fafb", padding: 20, textAlign: "center" }}>
-        <img src="/favicon.png" alt="AYSG Logo" style={{ width: 64, height: 64, borderRadius: 14, objectFit: "contain", marginBottom: 16 }} />
+        <img src="/favicon.webp" alt="AYSG Logo" style={{ width: 64, height: 64, borderRadius: 14, objectFit: "contain", marginBottom: 16 }} />
         <div style={{ fontSize: 56, marginBottom: 12 }}>✅</div>
         <h1 style={{ fontSize: 24, fontWeight: "bold", marginBottom: 8, color: "#111827" }}>Checked In!</h1>
         <p style={{ color: "#4b5563" }}>Your attendance for <strong>{event.name}</strong> has been submitted. The admin will verify it shortly.</p>
@@ -1152,7 +1152,7 @@ function PublicCheckIn({ event }) {
     <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", background: "#f3f4f6", padding: 20 }}>
       <div style={{ background: "white", padding: 32, borderRadius: 16, width: "100%", maxWidth: 400, boxShadow: "0 10px 25px -5px rgba(0,0,0,0.1)" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 16 }}>
-          <img src="/favicon.png" alt="AYSG Logo" style={{ width: 52, height: 52, borderRadius: 12, objectFit: "contain", flexShrink: 0 }} />
+          <img src="/favicon.webp" alt="AYSG Logo" style={{ width: 52, height: 52, borderRadius: 12, objectFit: "contain", flexShrink: 0 }} />
           <div>
             <h1 style={{ fontSize: 22, fontWeight: "bold", margin: 0, color: "#111827" }}>Event Check-In</h1>
             <p style={{ color: "#4b5563", margin: "2px 0 0 0", fontSize: 14 }}>{event.name} • {new Date(event.date).toLocaleDateString()}</p>
@@ -1279,7 +1279,7 @@ function CinematicTVMode({ events, members, attendance, setView }) {
 
       <div style={{ padding: '20px 5vw', display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: 'rgba(255,255,255,0.03)', backdropFilter: 'blur(20px)', borderBottom: '1px solid rgba(255,255,255,0.1)', flexWrap: 'wrap', gap: 20 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
-          <img src="/favicon.png" alt="AYSG Logo" style={{ width: 64, height: 64, borderRadius: 14, objectFit: 'contain', boxShadow: '0 8px 24px rgba(0,0,0,0.4)', flexShrink: 0 }} />
+          <img src="/favicon.webp" alt="AYSG Logo" style={{ width: 64, height: 64, borderRadius: 14, objectFit: 'contain', boxShadow: '0 8px 24px rgba(0,0,0,0.4)', flexShrink: 0 }} />
           <div>
             <h1 style={{ fontSize: 'clamp(32px, 4vw, 48px)', margin: 0, fontWeight: 800, background: 'linear-gradient(90deg, #fff, #a5b4fc)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>AYSG Live</h1>
             <p style={{ fontSize: 'clamp(16px, 2vw, 24px)', margin: '5px 0 0 0', color: 'rgba(255,255,255,0.6)' }}>{activeEvent?.name || "No Active Event"} &bull; {activeEvent?.venue || ""}</p>
@@ -1978,7 +1978,7 @@ function Sidebar({ view, setView, members, newJoinees, events, isAdmin, collapse
       </button>
       <div className="brand">
         <div className="brand-icon" style={{ overflow: "hidden", background: "transparent", borderRadius: "10px", padding: 0, border: "none" }}>
-          <img src="/favicon.png" style={{ width: "100%", height: "100%", objectFit: "contain" }} alt="AYSG Logo" />
+          <img src="/favicon.webp" style={{ width: "100%", height: "100%", objectFit: "contain" }} alt="AYSG Logo" />
         </div>
         <div className="brand-copy">
           <div className="brand-title">Arham Yuva Seva Group</div>
@@ -5083,7 +5083,7 @@ function buildReportHtml({ template, data, options }) {
 
   let htmlBody = "";
 
-  const logoUrl = typeof window !== "undefined" ? `${window.location.origin}/logo.png` : "/logo.png";
+  const logoUrl = typeof window !== "undefined" ? `${window.location.origin}/logo.webp` : "/logo.webp";
 
   const headerHtml = `
     <header class="report-header">
@@ -5270,8 +5270,8 @@ function buildReportHtml({ template, data, options }) {
           overflow: hidden;
           position: relative;
           border-radius: 20px;
-          background: #faf4e4;
-          border: 1px solid #ede4cf;
+          background: #ffffff;
+          border: 1px solid #e5e7eb;
           box-shadow: 0 4px 10px -2px rgba(0, 0, 0, 0.08);
           flex-shrink: 0;
           display: flex;
